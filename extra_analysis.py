@@ -204,7 +204,7 @@ for ax, g in zip(axes, ["TOP", "JUNGLE", "MIDDLE", "BOTTOM-ADC"]):
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(color="#E6E6E6")
 axes[0].set_ylabel("선수 평균 TCI")
-fig.suptitle(f"그림 7. 챌린저 한 명 = 점 하나 : 승률과 평균 TCI ({MIN_GAMES}경기 이상)",
+fig.suptitle(f"그림 10. 챌린저 한 명 = 점 하나 : 승률과 평균 TCI ({MIN_GAMES}경기 이상)",
              x=0.01, ha="left", fontweight="bold")
 fig.tight_layout()
 fig.savefig("figures/fig7_player_scatter.png", dpi=200, bbox_inches="tight")

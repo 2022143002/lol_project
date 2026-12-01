@@ -92,7 +92,7 @@ def fig1():
         ax.set_title(lane)
         ax.set_xlabel("결정계수 R² (높을수록 정확)")
         ax.grid(axis="y", visible=False)
-    fig.suptitle("그림 1. 라인별 모델 성능 비교 (매치 단위 5-fold 교차검증)", x=0.01, ha="left")
+    fig.suptitle("그림 2. 라인별 모델 성능 비교 (매치 단위 5-fold 교차검증)", x=0.01, ha="left")
     fig.tight_layout()
     save(fig, "fig1_model_rmse.png")
 
@@ -117,7 +117,7 @@ def fig2(tci):
         ax.set_xlabel("실제 타겟 y")
         ax.set_ylabel("예측 TCI")
         ax.grid(False)
-    fig.suptitle(f"그림 2. 실제 타겟과 예측 TCI의 비교 ({FINAL}, 학습에 쓰지 않은 경기 기준 · 색이 진할수록 데이터가 많음)",
+    fig.suptitle(f"그림 3. 실제 타겟과 예측 TCI의 비교 ({FINAL}, 학습에 쓰지 않은 경기 기준 · 색이 진할수록 데이터가 많음)",
                  x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.95))
     save(fig, "fig2_pred_vs_true.png")
@@ -140,7 +140,7 @@ def fig3():
         ax.set_title(lane)
         ax.set_xlabel("피처를 섞었을 때 RMSE 증가량")
         ax.grid(axis="y", visible=False)
-    fig.suptitle(f"그림 3. 라인별 피처 중요도 ({FINAL}, 순열 중요도)", x=0.01, ha="left")
+    fig.suptitle(f"그림 4. 라인별 피처 중요도 ({FINAL}, 순열 중요도)", x=0.01, ha="left")
     fig.tight_layout()
     save(fig, "fig3_importance.png")
 
@@ -170,7 +170,7 @@ def fig4():
         ax.set_title(f"{lane}   효과 크기 d = {d:.2f}")
         ax.grid(axis="x", visible=False)
     axes[0].set_ylabel("경기 평균 TCI")
-    fig.suptitle("그림 4. 챌린저와 비챌린저의 경기 평균 TCI 분포 (상자: 중간 50%, ◇: 평균)", x=0.01, ha="left")
+    fig.suptitle("그림 6. 챌린저와 비챌린저의 경기 평균 TCI 분포 (상자: 중간 50%, ◇: 평균)", x=0.01, ha="left")
     fig.tight_layout()
     save(fig, "fig4_challenger.png")
 
